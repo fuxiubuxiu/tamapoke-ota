@@ -1,0 +1,372 @@
+TPMAIL 1
+data 2026-12-25
+texto 圣诞快乐！
+item 59 1
+shinyegg 1
+fim
+data 2026-12-26
+id step111
+texto 计步功能异常暂时下线，补偿 6000 步奖励。
+egg 1
+fim
+data 2026-12-27
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-01-01
+texto 元旦快乐！新的一年继续收服更多宝可梦！
+item 58 5
+item 228 1
+item 32 2
+shinyegg 1
+fim
+data 2027-01-03
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-01-10
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-01-15
+texto 腊八快乐！喝碗腊八粥，暖暖过冬！
+item 57 5
+item 31 2
+shinyegg 1
+fim
+data 2027-01-17
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-01-24
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-01-30
+texto 小年快乐！扫尘祭灶，迎接新年！
+item 58 3
+item 32 2
+shinyegg 1
+fim
+data 2027-01-31
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-02-05
+texto 除夕快乐！团圆守岁，新年新气象！
+item 58 6
+item 228 2
+item 32 3
+shinyegg 1
+fim
+data 2027-02-06
+texto 春节快乐！祝你马年大吉，收服满满好运！
+item 59 1
+item 58 10
+item 228 2
+shinyegg 1
+fim
+data 2027-02-07
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-02-14
+texto 情人节快乐！和喜欢的宝可梦一起度过甜蜜一天！
+item 58 3
+item 228 1
+item 31 2
+shinyegg 1
+fim
+data 2027-02-20
+texto 元宵节快乐！月圆灯明，团团圆圆！
+item 58 5
+item 228 1
+shinyegg 1
+fim
+data 2027-02-21
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-02-27
+texto 宝可梦日快乐！感谢一路相伴，继续冒险吧！
+item 58 8
+item 228 2
+item 32 3
+shinyegg 1
+fim
+data 2027-02-28
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-03-07
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-03-08
+texto 妇女节快乐！愿你每天都闪闪发光！
+item 58 3
+item 31 2
+shinyegg 1
+fim
+data 2027-03-12
+texto 植树节快乐！播种绿色，和宝可梦一起守护自然！
+item 57 8
+item 228 1
+shinyegg 1
+fim
+data 2027-03-14
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-03-21
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-03-28
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-04-01
+texto 愚人节快乐！今天也要小心捣蛋鬼哦！
+item 56 10
+item 28 5
+shinyegg 1
+fim
+data 2027-04-04
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-04-05
+texto 清明安康！踏青赏春，注意休息！
+item 31 3
+item 57 5
+shinyegg 1
+fim
+data 2027-04-11
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-04-18
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-04-25
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-05-01
+texto 劳动节快乐！辛苦了，好好放松一下吧！
+item 58 5
+item 32 3
+item 34 2
+shinyegg 1
+fim
+data 2027-05-02
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-05-09
+texto 母亲节快乐！感谢妈妈的陪伴与付出！
+item 58 3
+item 228 1
+item 31 3
+shinyegg 1
+fim
+data 2027-05-16
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-05-23
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-05-30
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-06-01
+texto 儿童节快乐！永远保持童心和好奇心！
+item 58 8
+item 228 2
+item 32 3
+shinyegg 1
+fim
+data 2027-06-06
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-06-09
+texto 端午安康！吃粽子戴香囊，平安顺遂！
+item 58 5
+item 228 1
+item 32 2
+shinyegg 1
+fim
+data 2027-06-13
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-06-20
+texto 父亲节快乐！感谢爸爸一直以来的守护！
+item 58 3
+item 228 1
+item 32 3
+shinyegg 1
+fim
+data 2027-06-27
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-07-04
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-07-11
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-07-18
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-07-25
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-08-01
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-08-08
+texto 七夕快乐！愿美好与你相伴！
+item 58 3
+item 228 1
+item 31 2
+shinyegg 1
+fim
+data 2027-08-15
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-08-22
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-08-29
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-09-05
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-09-10
+texto 教师节快乐！感谢每一位教导过我们的人！
+item 58 3
+item 31 2
+shinyegg 1
+fim
+data 2027-09-12
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-09-15
+texto 中秋快乐！月圆人团圆，幸福常相伴！
+item 59 1
+item 58 10
+item 228 2
+shinyegg 1
+fim
+data 2027-09-19
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-09-26
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-10-01
+texto 国庆快乐！祝祖国繁荣昌盛，假期愉快！
+item 58 10
+item 228 2
+item 32 3
+shinyegg 1
+fim
+data 2027-10-03
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-10-08
+texto 重阳安康！登高望远，陪伴长辈！
+item 58 3
+item 31 2
+shinyegg 1
+fim
+data 2027-10-10
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-10-17
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-10-24
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-10-31
+texto 万圣节快乐！不给糖就捣蛋！
+item 58 3
+item 228 1
+item 57 8
+shinyegg 1
+fim
+data 2027-11-07
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-11-14
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-11-21
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-11-25
+texto 感恩节快乐！感谢一路有你！
+item 58 5
+item 32 3
+shinyegg 1
+fim
+data 2027-11-28
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-12-05
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-12-12
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-12-19
+texto 周日快乐！送你3颗高级球，祝新的一周顺利！
+item 58 3
+fim
+data 2027-12-24
+texto 平安夜快乐！愿平安喜乐，圣诞快乐！
+item 58 5
+item 228 1
+item 32 2
+shinyegg 1
+fim
+data 2026-12-28
+id travel24
+texto 去旅行最高24小时！奖励不变
+fim
+data 2026-12-29
+id update158144
+texto 更新提醒：背包进化石可携带或使用进化；仓库支持左右滑动；队伍页右侧新增孵化室入口。
+fim
