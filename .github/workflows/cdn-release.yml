@@ -8,6 +8,7 @@ on:
       - 'TamaPoke_*.bin'
       - 'cartas.bin'
       - 'm12.raw'
+      - 'upload.txt'
       - '.github/workflows/cdn-release.yml'
   workflow_dispatch:
 
@@ -19,6 +20,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch uploaded firmware and commit it
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f upload.txt ]; then
+            read -r url name sha < upload.txt
+            current=$(sha256sum "$name" 2>/dev/null | awk '{print $1}' || true)
+            if [ "$current" != "$sha" ]; then
+              curl -fsSL --retry 3 --max-time 180 -o "$name" "$url"
+              echo "$sha  $name" | sha256sum -c -
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add "$name"
+              git commit -m "Add $name"
+              git push origin HEAD:main
+            fi
+          fi
       - name: Publish OTA assets to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
