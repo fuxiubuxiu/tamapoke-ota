@@ -1,0 +1,28 @@
+name: cdn-release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ota.txt'
+      - 'TamaPoke_*.bin'
+      - 'cartas.bin'
+      - 'm12.raw'
+      - '.github/workflows/cdn-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish OTA assets to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view ota-cdn >/dev/null 2>&1 || gh release create ota-cdn --title "TamaPoke OTA" --notes "Static OTA assets"
+          fw=$(awk '$1=="fw"{print $2}' ota.txt)
+          gh release upload ota-cdn ota.txt "$fw" cartas.bin m12.raw --clobber
