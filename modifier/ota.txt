@@ -1,0 +1,6 @@
+TPOTA 1
+versao 1.3
+tag v1.3
+cdn https://ghproxy.net/https://raw.githubusercontent.com/fuxiubuxiu/tamapoke-ota/680df5ec9b23349d295f6f396b9a69c0d71f0833/modifier/
+fw TamaPoke_mod_1.3.bin 6765152 82d0679d1de8831ef9cef378b13946877f5d13c5db2fbe65f61a4aa10d194775
+fim
