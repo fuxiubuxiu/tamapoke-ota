@@ -9,6 +9,9 @@ on:
       - 'cartas.bin'
       - 'm12.raw'
       - 'upload.txt'
+      - 'modifier/ota.txt'
+      - 'modifier/TamaPoke_mod_*.bin'
+      - 'modifier/upload.txt'
       - '.github/workflows/cdn-release.yml'
   workflow_dispatch:
 
@@ -24,18 +27,23 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -f upload.txt ]; then
-            read -r url name sha < upload.txt
-            current=$(sha256sum "$name" 2>/dev/null | awk '{print $1}' || true)
+          for uf in upload.txt modifier/upload.txt; do
+            [ -f "$uf" ] || continue
+            read -r url name sha < "$uf"
+            dir=$(dirname "$uf")
+            if [ "$dir" = "." ]; then path="$name"; else path="$dir/$name"; fi
+            current=$(sha256sum "$path" 2>/dev/null | awk '{print $1}' || true)
             if [ "$current" != "$sha" ]; then
-              curl -fsSL --retry 3 --max-time 180 -o "$name" "$url"
-              echo "$sha  $name" | sha256sum -c -
-              git config user.name "github-actions[bot]"
-              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-              git add "$name"
-              git commit -m "Add $name"
-              git push origin HEAD:main
+              curl -fsSL --retry 3 --max-time 180 -o "$path" "$url"
+              echo "$sha  $path" | sha256sum -c -
+              git add "$path"
             fi
+          done
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add OTA firmware"
+            git push origin HEAD:main
           fi
       - name: Publish OTA assets to release
         env:
