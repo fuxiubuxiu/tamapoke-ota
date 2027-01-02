@@ -1,8 +1,8 @@
 TPOTA 1
-versao 1.58.173
-tag v1.58.173
-cdn https://gcore.jsdelivr.net/gh/fuxiubuxiu/tamapoke-ota@ea3ec0e8/
-fw TamaPoke_158173.bin 6754352 015a4ab654d6d4026aa57eab6e94e103c3836f5bc5403083aef750d5a6e68712
+versao 1.58.177
+tag v1.58.177
+cdn https://gcore.jsdelivr.net/gh/fuxiubuxiu/tamapoke-ota@9b5a962f8264042b63c961f697845a769cdb364c/
+fw TamaPoke_158177.bin 6758112 7d2015d3bc1f3b33c9320d380094433d34f77eb2ffadef4d19f5c3a386f048f4
 sd cartas.bin /mail/cartas.txt 7917 56e66a6664a2887b794b007ab6a960aa759fc2c893966622f987b6acf57da859
 sd m12.raw /snd/m12.raw 326400 bb05bcefc45b3a6f89ec4fc1279176470208d78f45aed76631d1dffe09d31c49
 fim
